@@ -1,0 +1,9 @@
+{
+  "name": "Material Icon Theme",
+  "description": "Material Design Icons for Repolith. This is a fork of the VS Code Material Icon Theme extension.",
+  "version": "1.0.1",
+  "type": "icon-theme",
+  "main": "repolith-icons.json",
+  "icon": "logo.png",
+  "license": "MIT"
+}
